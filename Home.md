@@ -1,0 +1,5 @@
+Welcome to the CIS3801C_Mobile_Web_Application wiki!
+
+# About This Project
+
+This project was created to show case utilizing HTML, CSS, and PHP in-conjunction with MySQL and Microsoft Azure. The website itself was made of a fictitious local retail store called 'Pets R Us'. This retail location serves as both a store with animal food, supplies, and other needs, as well as an adoption center complete with on-site veterinary services. The project allowed me to practice creating a website adding images, and flavor with fonts, colors, and also creating forms where users can input information to set up an appointment for the vet visit. This information is then stored on the MySQL database which can be viewed in PHPMyAdmin. I might look to tweak this project more in the future as I continue to build up my skills and to practice and turn it into something more than it has already become. 
